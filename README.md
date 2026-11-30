@@ -28,13 +28,31 @@ Desarrollador backend en prácticas en una consultora tecnológica multinacional
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA25?style=for-the-badge&logo=swagger&logoColor=white)
 
-## 📌 Proyectos
+## 🚀 Proyectos en desarrollo
 
-- [**PRIORIZA**](https://github.com/Ricardododo/PRIORIZA.git)
-- **App de escritorio, Gestor de tareas inteligente**.
-- Motor de reglas Heurísticas que prioriza de forma automática las tareas del usuario.
-- Notificaciones y alertas a email, generador PDF, compartir por WhatsApp.
-- Java, JavaFx, Maven, SQLite
+### RetailFlow API
+**Estado:** 🟡 En planificación y preparación.
+
+API REST backend para la gestión de productos, categorías, inventario, clientes y pedidos, orientada a entornos de retail y desarrollada con Java y Spring Boot.
+
+**Tecnologías previstas:**
+- Java 21
+- Spring Boot
+- PostgreSQL
+- Arquitectura hexagonal
+- JUnit 5 y Mockito
+- OpenAPI / Swagger
+- Maven
+- Git y GitHub
+
+**Objetivos del proyecto:**
+- Diseñar una API REST siguiendo buenas prácticas de desarrollo backend.
+- Aplicar arquitectura hexagonal y separación de responsabilidades.
+- Implementar autenticación y autorización mediante API Key y JWT.
+- Desarrollar pruebas unitarias y de integración.
+- Documentar la API mediante OpenAPI.
+
+🔗 **Repositorio:** [RetailFlow API](https://github.com/Ricardododo/retailflow-api)
 
 ## 🎯 Objetivo profesional
 
