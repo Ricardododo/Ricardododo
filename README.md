@@ -6,6 +6,14 @@
 
 💻 Junior Java Backend Developer | Java 21 | Spring Boot
 
+
+<div align="center">
+  <img src="./stamp_chibi_colombia_sin_logos.gif"
+       width="300"
+       alt="Mi avatar Chibi colombiano 🇨🇴"/>
+</div>
+
+
 Desarrollador backend en prácticas en una consultora tecnológica multinacional, participando en un proyecto del sector Retail.
 
 ## 🛠️ Tecnologías y herramientas
