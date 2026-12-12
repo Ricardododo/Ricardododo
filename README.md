@@ -7,7 +7,7 @@
 💻 Junior Java Backend Developer | Java 21 | Spring Boot
 
 <div align="center">
-  <img src="./chibi-colombia.gif" 
+  <img src="./Chibi desarrollador entre café y código.gif" 
        width="280"
        alt="Ricardo Chibi Developer"/>
 </div>
