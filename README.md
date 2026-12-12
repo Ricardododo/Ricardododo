@@ -4,11 +4,6 @@
 
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Finalizando+Pr%C3%A1cticas;Disponible;Java%2C+SQL%2C+Spring-Boot;Arquitectura+Hexagonal;Java+Lover;Adaptable+y+con+ganas+de+aprender;Love+to+learn+new+stuff!" alt="Typing SVG" /></a>
-<div align="center">
-  <img src="./assets/stamp_chibi_colombia_sin_logos.gif"
-       width="300"
-       alt="Chibi Developer Colombia"/>
-</div>
 
 💻 Junior Java Backend Developer | Java 21 | Spring Boot
 
