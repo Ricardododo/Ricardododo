@@ -4,15 +4,20 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Finalizando+Pr%C3%A1cticas;Disponible;Java%2C+SQL%2C+Spring-Boot;Arquitectura+Hexagonal;Java+Lover;Adaptable+y+con+ganas+de+aprender;Love+to+learn+new+stuff!" alt="Typing SVG" /></a>
 
-💻 Junior Java Backend Developer | Java 21 | Spring Boot
-
-<div align="center">
-  <img src="./Chibi desarrollador entre café y código.gif" 
-       width="280"
-       alt="Ricardo Chibi Developer"/>
-</div>
-
-Desarrollador backend en prácticas en una consultora tecnológica multinacional, participando en un proyecto del sector Retail.
+<table>
+  <tr>
+    <td width="62%" valign="middle">
+      💻 <b>Junior Java Backend Developer</b> | Java 21 | Spring Boot
+      <br><br>
+      Desarrollador backend en prácticas en una consultora tecnológica multinacional, participando en un proyecto del sector Retail.
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <img src="./chibi_programador_espejado.gif" 
+           width="280"
+           alt="Ricardo Chibi Developer"/>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Tecnologías y herramientas
 
